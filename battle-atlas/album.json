@@ -1,0 +1,725 @@
+{
+  "title": "SERA / BATTLE ATLAS",
+  "tracks": [
+    {
+      "id": "scrap-01",
+      "title": "錆色の朝焼け",
+      "areaId": "scrap",
+      "areaName": "廃材平原",
+      "bossName": null,
+      "durationSeconds": 84,
+      "src": "areas/scrap/scrap-01.mp3",
+      "sha256": "9d7ea08b1fe8b0f6b970f35f8af31470ffe99c5697de7e0499e069be31fb86e4"
+    },
+    {
+      "id": "scrap-02",
+      "title": "解体屋のステップ",
+      "areaId": "scrap",
+      "areaName": "廃材平原",
+      "bossName": null,
+      "durationSeconds": 78,
+      "src": "areas/scrap/scrap-02.mp3",
+      "sha256": "3620a2249004e1919a2a8cc98b30497d4ced2167e8c02ddbd493c33a204ea4d5"
+    },
+    {
+      "id": "scrap-03",
+      "title": "埋もれた巨輪",
+      "areaId": "scrap",
+      "areaName": "廃材平原",
+      "bossName": null,
+      "durationSeconds": 88,
+      "src": "areas/scrap/scrap-03.mp3",
+      "sha256": "c1795a43d1813e15bb776622d5a332e3fd9bdad6703502f6cd0cde3deecaf267"
+    },
+    {
+      "id": "scrap-04",
+      "title": "吊り荷の影",
+      "areaId": "scrap",
+      "areaName": "廃材平原",
+      "bossName": null,
+      "durationSeconds": 82,
+      "src": "areas/scrap/scrap-04.mp3",
+      "sha256": "bfd6dcfbb0cb0cf3143b8dc499164764f3688836b6dd9e66ec9707865cc5c326"
+    },
+    {
+      "id": "scrap-05",
+      "title": "鉄屑のロデオ",
+      "areaId": "scrap",
+      "areaName": "廃材平原",
+      "bossName": null,
+      "durationSeconds": 59.24,
+      "src": "areas/scrap/scrap-05.mp3",
+      "sha256": "a8859779a5005288649a1ec7003bbfd510a7e9e7e5322a0b304731a8182512f9"
+    },
+    {
+      "id": "scrap-06",
+      "title": "赤錆の雨",
+      "areaId": "scrap",
+      "areaName": "廃材平原",
+      "bossName": null,
+      "durationSeconds": 90,
+      "src": "areas/scrap/scrap-06.mp3",
+      "sha256": "b2414cfda15f2851a8fea5cfd079e077aefb65851f21d2cfb91dbddb4b592ac9"
+    },
+    {
+      "id": "scrap-07",
+      "title": "切断火花",
+      "areaId": "scrap",
+      "areaName": "廃材平原",
+      "bossName": null,
+      "durationSeconds": 76,
+      "src": "areas/scrap/scrap-07.mp3",
+      "sha256": "2f19e07329361569dd5cd32cea7e5e431c3a5b99d2ea13a10cca1e3c8b6b5798"
+    },
+    {
+      "id": "scrap-08",
+      "title": "空の燃料缶",
+      "areaId": "scrap",
+      "areaName": "廃材平原",
+      "bossName": null,
+      "durationSeconds": 80,
+      "src": "areas/scrap/scrap-08.mp3",
+      "sha256": "4657eca7243f98238516596befb31425adc4a08ad1748d038e2049d848893418"
+    },
+    {
+      "id": "scrap-09",
+      "title": "煙突の向こうへ",
+      "areaId": "scrap",
+      "areaName": "廃材平原",
+      "bossName": null,
+      "durationSeconds": 92,
+      "src": "areas/scrap/scrap-09.mp3",
+      "sha256": "3ac005597c6b0bc3eed92c475a7ead6f6cbe4513451d810f14695b68107fc92d"
+    },
+    {
+      "id": "scrap-10",
+      "title": "まだ動く心臓",
+      "areaId": "scrap",
+      "areaName": "廃材平原",
+      "bossName": null,
+      "durationSeconds": 94.5,
+      "src": "areas/scrap/scrap-10.mp3",
+      "sha256": "7b322ee1a2ee71d8b8524007017228f09808a9d19c81c8bf35aa07927e8b488a"
+    },
+    {
+      "id": "front-01",
+      "title": "無人の哨戒線",
+      "areaId": "front",
+      "areaName": "旧防衛線",
+      "bossName": null,
+      "durationSeconds": 84,
+      "src": "areas/front/front-01.mp3",
+      "sha256": "211a5e561776b431eaeeefedfff492d17a15167fb681026a296bb98acaade921"
+    },
+    {
+      "id": "front-02",
+      "title": "傾いた電探",
+      "areaId": "front",
+      "areaName": "旧防衛線",
+      "bossName": null,
+      "durationSeconds": 82,
+      "src": "areas/front/front-02.mp3",
+      "sha256": "67d6b763118f12783357c6d8da132f9f5b13149bb03ba49382ad554cb0f4bf92"
+    },
+    {
+      "id": "front-03",
+      "title": "要塞砲は眠らない",
+      "areaId": "front",
+      "areaName": "旧防衛線",
+      "bossName": null,
+      "durationSeconds": 90,
+      "src": "areas/front/front-03.mp3",
+      "sha256": "d461e9959ec54c8fc2463da353d6097e66e6c0ca0da9214585ee9b12996f2b2d"
+    },
+    {
+      "id": "front-04",
+      "title": "鉄条の疾走",
+      "areaId": "front",
+      "areaName": "旧防衛線",
+      "bossName": null,
+      "durationSeconds": 78,
+      "src": "areas/front/front-04.mp3",
+      "sha256": "d327018d3f4e4b1b991dc1ee2e15a99fccea6711aed059431a7bb9040dea4302"
+    },
+    {
+      "id": "front-05",
+      "title": "防塁の影絵",
+      "areaId": "front",
+      "areaName": "旧防衛線",
+      "bossName": null,
+      "durationSeconds": 86,
+      "src": "areas/front/front-05.mp3",
+      "sha256": "c35fc4626f8c5dc254a2a5b1f648f1bddb58d128acbbec7c29b09afd2eafb043"
+    },
+    {
+      "id": "front-06",
+      "title": "弾道予測",
+      "areaId": "front",
+      "areaName": "旧防衛線",
+      "bossName": null,
+      "durationSeconds": 80,
+      "src": "areas/front/front-06.mp3",
+      "sha256": "41f35283ccc6c994184dea6b01c95be9044aaa3f004376dc31ac21daa228dd9b"
+    },
+    {
+      "id": "front-07",
+      "title": "砕けた門",
+      "areaId": "front",
+      "areaName": "旧防衛線",
+      "bossName": null,
+      "durationSeconds": 88,
+      "src": "areas/front/front-07.mp3",
+      "sha256": "3f6574dab9d2f9601559649e2e3ad8dbe63f5c50973ec40004df60797aa61cb5"
+    },
+    {
+      "id": "front-08",
+      "title": "援軍なき行進",
+      "areaId": "front",
+      "areaName": "旧防衛線",
+      "bossName": null,
+      "durationSeconds": 94,
+      "src": "areas/front/front-08.mp3",
+      "sha256": "9450f593b6faf8930140849d9300d70f2a52d48b15518d55d240662686d5dd24"
+    },
+    {
+      "id": "front-09",
+      "title": "逆光の照準器",
+      "areaId": "front",
+      "areaName": "旧防衛線",
+      "bossName": null,
+      "durationSeconds": 80,
+      "src": "areas/front/front-09.mp3",
+      "sha256": "5413e84de955eb67ebb30833a477df0b7548f80288adab610cc8883f50a115e2"
+    },
+    {
+      "id": "front-10",
+      "title": "最後の防壁",
+      "areaId": "front",
+      "areaName": "旧防衛線",
+      "bossName": null,
+      "durationSeconds": 98,
+      "src": "areas/front/front-10.mp3",
+      "sha256": "86384bce9a5fcfd283831b9e08ad374df745216dcffec9f86a32a008ec6a8340"
+    },
+    {
+      "id": "works-01",
+      "title": "組立塔の目覚め",
+      "areaId": "works",
+      "areaName": "白色工廠",
+      "bossName": null,
+      "durationSeconds": 84,
+      "src": "areas/works/works-01.mp3",
+      "sha256": "7fa640a8810901a2dda5227085672a61b5589fdb920740b323a7c7fe49b03263"
+    },
+    {
+      "id": "works-02",
+      "title": "陶製の外殻",
+      "areaId": "works",
+      "areaName": "白色工廠",
+      "bossName": null,
+      "durationSeconds": 88,
+      "src": "areas/works/works-02.mp3",
+      "sha256": "998b8f48142aecece4baeb088c51d0befb87127f7dff186ff1bd89b875d027cd"
+    },
+    {
+      "id": "works-03",
+      "title": "零番ライン",
+      "areaId": "works",
+      "areaName": "白色工廠",
+      "bossName": null,
+      "durationSeconds": 76,
+      "src": "areas/works/works-03.mp3",
+      "sha256": "4e5cdec77e5b42529852291f510a7b52ef8becbc1a632bbba45f24750b472271"
+    },
+    {
+      "id": "works-04",
+      "title": "二枚刃のワルツ",
+      "areaId": "works",
+      "areaName": "白色工廠",
+      "bossName": null,
+      "durationSeconds": 86,
+      "src": "areas/works/works-04.mp3",
+      "sha256": "42bdfd4c17d7a0b0d81cfa3aa29256b534604de7e7907cffde96b222dbf1b7fe"
+    },
+    {
+      "id": "works-05",
+      "title": "純白の圧力",
+      "areaId": "works",
+      "areaName": "白色工廠",
+      "bossName": null,
+      "durationSeconds": 90,
+      "src": "areas/works/works-05.mp3",
+      "sha256": "bcc19591de267ee5e4382ec06b194bd94e78ec3edeab76481894b910b3ae631e"
+    },
+    {
+      "id": "works-06",
+      "title": "配線の迷路",
+      "areaId": "works",
+      "areaName": "白色工廠",
+      "bossName": null,
+      "durationSeconds": 80,
+      "src": "areas/works/works-06.mp3",
+      "sha256": "c7e7d0b5fcc6e89fadf4d31747e8d8d2523e6d310b6befe599a5fafce7bd3824"
+    },
+    {
+      "id": "works-07",
+      "title": "送風区画",
+      "areaId": "works",
+      "areaName": "白色工廠",
+      "bossName": null,
+      "durationSeconds": 82,
+      "src": "areas/works/works-07.mp3",
+      "sha256": "692734db0bf1c771b3df990b272c597af8caee4e2543b37b23aeda20ca91bc65"
+    },
+    {
+      "id": "works-08",
+      "title": "規格外の鼓動",
+      "areaId": "works",
+      "areaName": "白色工廠",
+      "bossName": null,
+      "durationSeconds": 90,
+      "src": "areas/works/works-08.mp3",
+      "sha256": "37de967cc20b3a72cb62e55cd9a45a53a02721da908942cbba283002849e87ef"
+    },
+    {
+      "id": "works-09",
+      "title": "検査灯の下で",
+      "areaId": "works",
+      "areaName": "白色工廠",
+      "bossName": null,
+      "durationSeconds": 86,
+      "src": "areas/works/works-09.mp3",
+      "sha256": "81ba34685c9184ca8f6d13be72dc7bf70f6f2372d2cff7afc7138b96f0971365"
+    },
+    {
+      "id": "works-10",
+      "title": "殻を破る光",
+      "areaId": "works",
+      "areaName": "白色工廠",
+      "bossName": null,
+      "durationSeconds": 96,
+      "src": "areas/works/works-10.mp3",
+      "sha256": "43b57689010b396faabdd284ed104f96b23aaacaecb06e34154218e9183721a5"
+    },
+    {
+      "id": "skyway-01",
+      "title": "雲海への合流",
+      "areaId": "skyway",
+      "areaName": "高架空路",
+      "bossName": null,
+      "durationSeconds": 86,
+      "src": "areas/skyway/skyway-01.mp3",
+      "sha256": "bf5fdd58ec9a2c5a695588bd2444d6aa2acf527a17e608587658873418183802"
+    },
+    {
+      "id": "skyway-02",
+      "title": "斜張橋の弦",
+      "areaId": "skyway",
+      "areaName": "高架空路",
+      "bossName": null,
+      "durationSeconds": 80,
+      "src": "areas/skyway/skyway-02.mp3",
+      "sha256": "9a4e7b8950605d339ec3668683a4cef92b210a45675520efaa686843978d6c72"
+    },
+    {
+      "id": "skyway-03",
+      "title": "風車列を抜けて",
+      "areaId": "skyway",
+      "areaName": "高架空路",
+      "bossName": null,
+      "durationSeconds": 81.9,
+      "src": "areas/skyway/skyway-03.mp3",
+      "sha256": "7a51501988f2f521f85f4a33b831949cb5e693350b258e4a4cc2e455d27f2a28"
+    },
+    {
+      "id": "skyway-04",
+      "title": "路面消失",
+      "areaId": "skyway",
+      "areaName": "高架空路",
+      "bossName": null,
+      "durationSeconds": 76,
+      "src": "areas/skyway/skyway-04.mp3",
+      "sha256": "c43f729352cae59d4b890cb6a73f7758ca5fa2ca53c02f66ebfacac91ec86459"
+    },
+    {
+      "id": "skyway-05",
+      "title": "高速分岐",
+      "areaId": "skyway",
+      "areaName": "高架空路",
+      "bossName": null,
+      "durationSeconds": 82,
+      "src": "areas/skyway/skyway-05.mp3",
+      "sha256": "e53daf179a17b6a7a607c81c5fcc7673cca7cbf8672e004a24879faa51233453"
+    },
+    {
+      "id": "skyway-06",
+      "title": "逆風の旋回",
+      "areaId": "skyway",
+      "areaName": "高架空路",
+      "bossName": null,
+      "durationSeconds": 90,
+      "src": "areas/skyway/skyway-06.mp3",
+      "sha256": "21a231f54a651b1a4fd71b805185157749fda52ff52c1d39f40b6e47f0e55fd6"
+    },
+    {
+      "id": "skyway-07",
+      "title": "標識のない空",
+      "areaId": "skyway",
+      "areaName": "高架空路",
+      "bossName": null,
+      "durationSeconds": 83.3,
+      "src": "areas/skyway/skyway-07.mp3",
+      "sha256": "fd37da10f612ef74661ee24c99061f38ddc7c9c8a3e2567df12850fea0bd107c"
+    },
+    {
+      "id": "skyway-08",
+      "title": "乱気流警報",
+      "areaId": "skyway",
+      "areaName": "高架空路",
+      "bossName": null,
+      "durationSeconds": 78,
+      "src": "areas/skyway/skyway-08.mp3",
+      "sha256": "32317781f95948903748aae1a7032190d891147382f2b6190349ebae28610daa"
+    },
+    {
+      "id": "skyway-09",
+      "title": "残照を追って",
+      "areaId": "skyway",
+      "areaName": "高架空路",
+      "bossName": null,
+      "durationSeconds": 90,
+      "src": "areas/skyway/skyway-09.mp3",
+      "sha256": "cfb12f4433d6da9bae8d9818df2f3943a974609a19417f36a510f40048aec7d0"
+    },
+    {
+      "id": "skyway-10",
+      "title": "地平線を越えろ",
+      "areaId": "skyway",
+      "areaName": "高架空路",
+      "bossName": null,
+      "durationSeconds": 96,
+      "src": "areas/skyway/skyway-10.mp3",
+      "sha256": "4e5ac02300274d1492f3f14106dc528e2ed2458e7d97708f26dafa7b2b0e8ba2"
+    },
+    {
+      "id": "cathedral-01",
+      "title": "円窓の残光",
+      "areaId": "cathedral",
+      "areaName": "大聖堂跡",
+      "bossName": null,
+      "durationSeconds": 90,
+      "src": "areas/cathedral/cathedral-01.mp3",
+      "sha256": "d6011e74be0c31bdc1c6cc2c1baa65b09bc41dc4f56b7decd0025507dd6683dc"
+    },
+    {
+      "id": "cathedral-02",
+      "title": "傾いた鐘楼",
+      "areaId": "cathedral",
+      "areaName": "大聖堂跡",
+      "bossName": null,
+      "durationSeconds": 86,
+      "src": "areas/cathedral/cathedral-02.mp3",
+      "sha256": "394780bb87dec10d7e589402e941052711de4d84d460059cd9439189e21b06e9"
+    },
+    {
+      "id": "cathedral-03",
+      "title": "瓦礫の舞踏会",
+      "areaId": "cathedral",
+      "areaName": "大聖堂跡",
+      "bossName": null,
+      "durationSeconds": 82,
+      "src": "areas/cathedral/cathedral-03.mp3",
+      "sha256": "49921d3518478a49515d0055349cd6d76bfcde40b46e364e54e10e16c79a0f6c"
+    },
+    {
+      "id": "cathedral-04",
+      "title": "天井のない聖歌",
+      "areaId": "cathedral",
+      "areaName": "大聖堂跡",
+      "bossName": null,
+      "durationSeconds": 94,
+      "src": "areas/cathedral/cathedral-04.mp3",
+      "sha256": "42c57abcbfee5094bba78a8dd75ed15057cbbb35ccd213c4598dd78f51892e47"
+    },
+    {
+      "id": "cathedral-05",
+      "title": "銀糸の操演",
+      "areaId": "cathedral",
+      "areaName": "大聖堂跡",
+      "bossName": null,
+      "durationSeconds": 78,
+      "src": "areas/cathedral/cathedral-05.mp3",
+      "sha256": "2a6876d989fd164e1a110a53c394c37da1238a2362df60fb87a1e6090a506d92"
+    },
+    {
+      "id": "cathedral-06",
+      "title": "折れた尖塔",
+      "areaId": "cathedral",
+      "areaName": "大聖堂跡",
+      "bossName": null,
+      "durationSeconds": 57.93,
+      "src": "areas/cathedral/cathedral-06.mp3",
+      "sha256": "d62172c25b8dae6105113204ed8e564fe8026d6b88e00c4212f02591d896d269"
+    },
+    {
+      "id": "cathedral-07",
+      "title": "金色の塵",
+      "areaId": "cathedral",
+      "areaName": "大聖堂跡",
+      "bossName": null,
+      "durationSeconds": 62.21,
+      "src": "areas/cathedral/cathedral-07.mp3",
+      "sha256": "b069be6762e644fcb7cde8d5f72900d7cfdf9090c3517d2d7db8e2b979fa266a"
+    },
+    {
+      "id": "cathedral-08",
+      "title": "石床に刻む剣",
+      "areaId": "cathedral",
+      "areaName": "大聖堂跡",
+      "bossName": null,
+      "durationSeconds": 82,
+      "src": "areas/cathedral/cathedral-08.mp3",
+      "sha256": "e5527714081c55323cf0b449e479f1bf522f8534807e02b153e8048b553dea99"
+    },
+    {
+      "id": "cathedral-09",
+      "title": "西日と黒い翼",
+      "areaId": "cathedral",
+      "areaName": "大聖堂跡",
+      "bossName": null,
+      "durationSeconds": 92,
+      "src": "areas/cathedral/cathedral-09.mp3",
+      "sha256": "7c47f295e63fe9493290477692f55c1eee88f57dfd81bf16f104a90b8146e611"
+    },
+    {
+      "id": "cathedral-10",
+      "title": "日没のレクイエム",
+      "areaId": "cathedral",
+      "areaName": "大聖堂跡",
+      "bossName": null,
+      "durationSeconds": 98,
+      "src": "areas/cathedral/cathedral-10.mp3",
+      "sha256": "d56a3d0cca780e9a3be433d2197e69f68d469cc503c83a35dff988853db43306"
+    },
+    {
+      "id": "mist-01",
+      "title": "霧中の通電",
+      "areaId": "mist",
+      "areaName": "霧の森",
+      "bossName": null,
+      "durationSeconds": 77.09,
+      "src": "areas/mist/mist-01.mp3",
+      "sha256": "8ffa22fdd1dc8133d3c6366964f081eef5006cffa09b09844a37f588540efc2b"
+    },
+    {
+      "id": "mist-02",
+      "title": "鉄塔の梢",
+      "areaId": "mist",
+      "areaName": "霧の森",
+      "bossName": null,
+      "durationSeconds": 88,
+      "src": "areas/mist/mist-02.mp3",
+      "sha256": "bd4803dbe5cb7c4f3c3c8c39d9c043e297ce69c7930ae10556d784b2e5e31618"
+    },
+    {
+      "id": "mist-03",
+      "title": "足音は三つ",
+      "areaId": "mist",
+      "areaName": "霧の森",
+      "bossName": null,
+      "durationSeconds": 78,
+      "src": "areas/mist/mist-03.mp3",
+      "sha256": "2157fede18c8f495db9b4a61e0ad6fa1a51ac2d669b23c957d8fa25ba091975c"
+    },
+    {
+      "id": "mist-04",
+      "title": "露を弾く光輪",
+      "areaId": "mist",
+      "areaName": "霧の森",
+      "bossName": null,
+      "durationSeconds": 82,
+      "src": "areas/mist/mist-04.mp3",
+      "sha256": "d62323d235ea968b4a7f6bfc33c4bc1f9793914a56aa765bc4f945533dd09422"
+    },
+    {
+      "id": "mist-05",
+      "title": "誘導電流",
+      "areaId": "mist",
+      "areaName": "霧の森",
+      "bossName": null,
+      "durationSeconds": 80,
+      "src": "areas/mist/mist-05.mp3",
+      "sha256": "c0f0ed5d2a74183443d9bb37e56a09c442f45abe2220f48b31fbd8b57d4eb1fb"
+    },
+    {
+      "id": "mist-06",
+      "title": "夜行性の翼",
+      "areaId": "mist",
+      "areaName": "霧の森",
+      "bossName": null,
+      "durationSeconds": 90,
+      "src": "areas/mist/mist-06.mp3",
+      "sha256": "d94136bca244a92843b2c8591fef96107ce2ae49a7636281e702ceb837018242"
+    },
+    {
+      "id": "mist-07",
+      "title": "切れた導線",
+      "areaId": "mist",
+      "areaName": "霧の森",
+      "bossName": null,
+      "durationSeconds": 86,
+      "src": "areas/mist/mist-07.mp3",
+      "sha256": "0908694ac9862b984696653e8a89d2cbcc9ecc7d6f9eaafd8020f1d490c7ba1a"
+    },
+    {
+      "id": "mist-08",
+      "title": "薄明の獣道",
+      "areaId": "mist",
+      "areaName": "霧の森",
+      "bossName": null,
+      "durationSeconds": 90,
+      "src": "areas/mist/mist-08.mp3",
+      "sha256": "7b0461f16aee80d7a4addd15972ff404558fe2eb09a991ad22eee994f7a29947"
+    },
+    {
+      "id": "mist-09",
+      "title": "鉄の森が鳴る",
+      "areaId": "mist",
+      "areaName": "霧の森",
+      "bossName": null,
+      "durationSeconds": 88,
+      "src": "areas/mist/mist-09.mp3",
+      "sha256": "69a4abf237f7c04a1ab4af5d0e641f4c6898c06de883b982a75190126d3a2b6a"
+    },
+    {
+      "id": "mist-10",
+      "title": "霧が晴れるまで",
+      "areaId": "mist",
+      "areaName": "霧の森",
+      "bossName": null,
+      "durationSeconds": 98,
+      "src": "areas/mist/mist-10.mp3",
+      "sha256": "6095d7d929435b7a9474b35bad66b394c1b31e8f56488db46bc49bf0b8b442d5"
+    },
+    {
+      "id": "bittaran",
+      "title": "四脚の地鳴り",
+      "areaId": "scrap",
+      "areaName": "廃材平原",
+      "bossName": "ビットタラン",
+      "durationSeconds": 108,
+      "src": "bosses/bittaran/bittaran.mp3",
+      "sha256": "1e5631ea404006605782a05edbb554eaba1b97ae06957ba2a29782d3acd0190e"
+    },
+    {
+      "id": "smasher-v",
+      "title": "鉄拳五番勝負",
+      "areaId": "scrap",
+      "areaName": "廃材平原",
+      "bossName": "スマッシャーV",
+      "durationSeconds": 102,
+      "src": "bosses/smasher-v/smasher-v.mp3",
+      "sha256": "fc2f1187a9da81495895aa55c6458b8151b6d1d613745eb0d4dd899fad2012a5"
+    },
+    {
+      "id": "arsenal",
+      "title": "全砲門、開放",
+      "areaId": "front",
+      "areaName": "旧防衛線",
+      "bossName": "ビットタラン・アーセナル",
+      "durationSeconds": 110,
+      "src": "bosses/arsenal/arsenal.mp3",
+      "sha256": "450b48e3606e440a647e84cf40659c1b4ead99fcb41e16d25a47200345570674"
+    },
+    {
+      "id": "longbow",
+      "title": "射線の果て",
+      "areaId": "front",
+      "areaName": "旧防衛線",
+      "bossName": "ロングボウ",
+      "durationSeconds": 99.32,
+      "src": "bosses/longbow/longbow.mp3",
+      "sha256": "03938bc0be1cd4b778b42b5bf33a05fb85d88c127e854b49e5ba0b73331ecc50"
+    },
+    {
+      "id": "orblance",
+      "title": "白熱する槍",
+      "areaId": "works",
+      "areaName": "白色工廠",
+      "bossName": "オーブランス",
+      "durationSeconds": 106,
+      "src": "bosses/orblance/orblance.mp3",
+      "sha256": "e17517344b1eecca4c378f3666c7c5c0b2669dbb2d59db5c36ea4bd1234192e0"
+    },
+    {
+      "id": "satellite",
+      "title": "衛星砲の輪舞",
+      "areaId": "works",
+      "areaName": "白色工廠",
+      "bossName": "サテライト",
+      "durationSeconds": 100,
+      "src": "bosses/satellite/satellite.mp3",
+      "sha256": "cd8ac2c46b9614b2253d9da28032a78740bf1fc8a3f18fefd92f756fd6dc498d"
+    },
+    {
+      "id": "kite",
+      "title": "天鉤、雲を裂く",
+      "areaId": "skyway",
+      "areaName": "高架空路",
+      "bossName": "カイト",
+      "durationSeconds": 108,
+      "src": "bosses/kite/kite.mp3",
+      "sha256": "3c7c08560b6aadd63eb8b458d8298393276c26ffc879520b47e3cdb0ba0c4c68"
+    },
+    {
+      "id": "gale",
+      "title": "急降下限界",
+      "areaId": "skyway",
+      "areaName": "高架空路",
+      "bossName": "ゲイル",
+      "durationSeconds": 100,
+      "src": "bosses/gale/gale.mp3",
+      "sha256": "3ed26d67680176639af4a318a364bc49a91cb9e37344f944fe7b8ddc6a53a0ff"
+    },
+    {
+      "id": "silvestein",
+      "title": "落日の教皇",
+      "areaId": "cathedral",
+      "areaName": "大聖堂跡",
+      "bossName": "教皇シルベスタイン",
+      "durationSeconds": 124,
+      "src": "bosses/silvestein/silvestein.mp3",
+      "sha256": "27137648010899a953b68c84ce8bd8c94612fcc49e6248528b74fdb396019fc9"
+    },
+    {
+      "id": "aries",
+      "title": "四蹄の誓い",
+      "areaId": "cathedral",
+      "areaName": "大聖堂跡",
+      "bossName": "アリエス",
+      "durationSeconds": 108,
+      "src": "bosses/aries/aries.mp3",
+      "sha256": "66efa58e6c67ac538b11c010d891fcc43ccf2b845386a08a797d97ec66f3a927"
+    },
+    {
+      "id": "basilisk",
+      "title": "蛇行剣舞",
+      "areaId": "mist",
+      "areaName": "霧の森",
+      "bossName": "バジリスク",
+      "durationSeconds": 108,
+      "src": "bosses/basilisk/basilisk.mp3",
+      "sha256": "9191818b07920cb18688542d2f67eadf5ab6b52cf24843926a420badfc24cc31"
+    },
+    {
+      "id": "serpent",
+      "title": "毒霧の背骨",
+      "areaId": "mist",
+      "areaName": "霧の森",
+      "bossName": "ビットタラン・セルペント",
+      "durationSeconds": 102,
+      "src": "bosses/serpent/serpent.mp3",
+      "sha256": "e4e5ddfb8ccf4c8507029d3c312c90e5e5fd8716009681be626c7ba5e0e3979b"
+    }
+  ]
+}
