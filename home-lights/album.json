@@ -1,0 +1,86 @@
+{
+  "title": "SERA / HOME LIGHTS",
+  "tracks": [
+    {
+      "id": "home-starter-01",
+      "title": "トタン屋根の夜",
+      "hubId": "starter",
+      "hubName": "初期拠点",
+      "durationSeconds": 100,
+      "src": "starter/starter-01.mp3",
+      "sha256": "f4e5b6a385bc3c4c0d5fd718b4267aa5f2f93234edff4c23c7c0db5addd60838"
+    },
+    {
+      "id": "home-starter-02",
+      "title": "ふたりぶんの工具",
+      "hubId": "starter",
+      "hubName": "初期拠点",
+      "durationSeconds": 92,
+      "src": "starter/starter-02.mp3",
+      "sha256": "9fdba734200ab21d7adc688e70e9de714030807eebee5526171db88430f2c78d"
+    },
+    {
+      "id": "home-starter-03",
+      "title": "灯りを消さずに",
+      "hubId": "starter",
+      "hubName": "初期拠点",
+      "durationSeconds": 104,
+      "src": "starter/starter-03.mp3",
+      "sha256": "001a6edbdb810e1209d774d9a811c883cf3afc67e95f3880cc12954955817e0e"
+    },
+    {
+      "id": "home-base-01",
+      "title": "クレートの朝仕事",
+      "hubId": "base",
+      "hubName": "BASE",
+      "durationSeconds": 94.4,
+      "src": "base/base-01.mp3",
+      "sha256": "b2b7365f28ef3d08f3ec0b0b371cb1f5b0f6f19fba3e58d5be29cbe1145197f9"
+    },
+    {
+      "id": "home-base-02",
+      "title": "炉のそばで",
+      "hubId": "base",
+      "hubName": "BASE",
+      "durationSeconds": 100,
+      "src": "base/base-02.mp3",
+      "sha256": "df0ff9ab86621a498fd4d9e002a058059c62c51b68f8a5db4fec6b8e0dad20e1"
+    },
+    {
+      "id": "home-base-03",
+      "title": "三本の作業腕",
+      "hubId": "base",
+      "hubName": "BASE",
+      "durationSeconds": 94,
+      "src": "base/base-03.mp3",
+      "sha256": "77aedb6b5803ed8dc01e28c9c3280302c038576e3e69abf7ee789a7bd656040e"
+    },
+    {
+      "id": "home-nexus-01",
+      "title": "検査リングの青",
+      "hubId": "nexus",
+      "hubName": "NEXUS",
+      "durationSeconds": 104,
+      "src": "nexus/nexus-01.mp3",
+      "sha256": "bac5f7ae209b3382ece20b153582a18c28962d7b8bbe827f597f057ec003e645"
+    },
+    {
+      "id": "home-nexus-02",
+      "title": "換装シーケンス",
+      "hubId": "nexus",
+      "hubName": "NEXUS",
+      "durationSeconds": 96,
+      "src": "nexus/nexus-02.mp3",
+      "sha256": "7e039619e685906335aa22828d29302096b8fadee16dbbd94b2b86e709aba3b3"
+    },
+    {
+      "id": "home-nexus-03",
+      "title": "ゲートが開く前に",
+      "hubId": "nexus",
+      "hubName": "NEXUS",
+      "durationSeconds": 108,
+      "src": "nexus/nexus-03.mp3",
+      "sha256": "1e6e72ab373e33cc9566532c22a83c2eaaf82a73b29bdaf5c1448a23d436281a"
+    }
+  ]
+}
