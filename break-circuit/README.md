@@ -5,6 +5,7 @@
 - [SERAポータルのBGM一覧](https://shejklgaia-png.github.io/Create_Tool/music/) から試聴できます。
 - `mp3/` は試聴用（曲末に余韻あり）、`godot/audio/sera_break_circuit/` はゲーム用のループOGGとGodotインポート設定です。
 - ゲーム本体の再生設定には未接続です。採用する場合は、`godot/audio/` 以下をプロジェクトの `res://audio/` に取り込み、対象OGGを AudioStreamPlayer の stream に設定します。Loop を有効、Loop Offset を0秒に設定します。
+- **演出用4レイヤー分離版（10曲・40 OGG）** は [SERA本体リポジトリ](https://github.com/shejklgaia-png/-/tree/main/BGM/break_circuit/stems) に保存。ドラム、ベース、シンセ、アンビエントの個別音量で演出を構成できます。[音源・同期再生・演出設定の案内](https://github.com/shejklgaia-png/-/blob/main/BGM/break_circuit/stems/README_ja.md)。元ミックスからの推定分離です。
 - 曲ごとの秒数、ハッシュ、相対パスは [album.json](album.json) を参照してください。
 
 | # | 曲名 | BPM | 試聴 | 1ループ | 使用場面の例 | 音源 |
