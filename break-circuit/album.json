@@ -1,0 +1,226 @@
+{
+  "schema": "sera.bgm.album.v1",
+  "title": "SERA — BREAK CIRCUIT",
+  "date": "2026-12-28",
+  "genre": [
+    "Jungle",
+    "Drum & Bass",
+    "Ambient",
+    "Cyber electronic"
+  ],
+  "status": "制作曲・本編再生未接続",
+  "sample_rate_hz": 48000,
+  "channels": 2,
+  "tracks": [
+    {
+      "number": 1,
+      "id": "break-circuit-01-glassline",
+      "title": "Glassline",
+      "bpm": 172,
+      "scene": "雨の高架街・初戦",
+      "mp3": {
+        "path": "mp3/01_Glassline.mp3",
+        "duration_seconds": 113.9959,
+        "bytes": 2912868,
+        "sha256": "bbae4930ba38225fb5c0ce1fbca2ca2a146754fc9087695f243c4b7ef4c6a911"
+      },
+      "game": {
+        "path": "godot/audio/sera_break_circuit/01_Glassline.ogg",
+        "duration_seconds": 89.3019,
+        "bytes": 2094315,
+        "sha256": "f57878b1e52eec95a59233f07eb90aa57a780a874a36194f1210fbeddf6b525c",
+        "loop": true,
+        "loop_offset_seconds": 0
+      }
+    },
+    {
+      "number": 2,
+      "id": "break-circuit-02-hex-maw",
+      "title": "Hex Maw",
+      "bpm": 176,
+      "scene": "重装機との接近戦",
+      "mp3": {
+        "path": "mp3/02_Hex_Maw.mp3",
+        "duration_seconds": 110.7309,
+        "bytes": 3032482,
+        "sha256": "34c0c0e7a4017455dc54ab0c6a3a8d976bcdf54216ff46f257747722205fb823"
+      },
+      "game": {
+        "path": "godot/audio/sera_break_circuit/02_Hex_Maw.ogg",
+        "duration_seconds": 98.1716,
+        "bytes": 2527638,
+        "sha256": "eba27620d003f423d228045b910bdacf6e72a7512f3c0bd9a2d6850be340941b",
+        "loop": true,
+        "loop_offset_seconds": 0
+      }
+    },
+    {
+      "number": 3,
+      "id": "break-circuit-03-tidal-memory",
+      "title": "Tidal Memory",
+      "bpm": 164,
+      "scene": "水没都市・防衛戦",
+      "mp3": {
+        "path": "mp3/03_Tidal_Memory.mp3",
+        "duration_seconds": 120.2772,
+        "bytes": 3135855,
+        "sha256": "228e0bbe81c1e29191b856eae9bdd06f87de47874f40211c397cf8ae697b7283"
+      },
+      "game": {
+        "path": "godot/audio/sera_break_circuit/03_Tidal_Memory.ogg",
+        "duration_seconds": 87.7968,
+        "bytes": 2139590,
+        "sha256": "7eb7492fd684833f2ce297e5ab2235d9daecaad53d0a13b773dca4ad322cc3a4",
+        "loop": true,
+        "loop_offset_seconds": 0
+      }
+    },
+    {
+      "number": 4,
+      "id": "break-circuit-04-phase-thief",
+      "title": "Phase Thief",
+      "bpm": 180,
+      "scene": "高速機との一騎打ち",
+      "mp3": {
+        "path": "mp3/04_Phase_Thief.mp3",
+        "duration_seconds": 119.1833,
+        "bytes": 3027566,
+        "sha256": "cc77233ecd442fb73845138ac20b698edb8c29167235be81f3157f9fcadc5a73"
+      },
+      "game": {
+        "path": "godot/audio/sera_break_circuit/04_Phase_Thief.ogg",
+        "duration_seconds": 106.6689,
+        "bytes": 2636186,
+        "sha256": "8558d4c20e5c36447cd82acaebca1881df6f86e02428f70417360943f2f88fa9",
+        "loop": true,
+        "loop_offset_seconds": 0
+      }
+    },
+    {
+      "number": 5,
+      "id": "break-circuit-05-amber-guard",
+      "title": "Amber Guard",
+      "bpm": 170,
+      "scene": "相棒を守る戦い",
+      "mp3": {
+        "path": "mp3/05_Amber_Guard.mp3",
+        "duration_seconds": 127.1143,
+        "bytes": 3241886,
+        "sha256": "03efae7f8247d45da14bab7c1a8515c572c22a7bc892329a8f137ccf2d7968e1"
+      },
+      "game": {
+        "path": "godot/audio/sera_break_circuit/05_Amber_Guard.ogg",
+        "duration_seconds": 124.2353,
+        "bytes": 2907104,
+        "sha256": "f995fcb12fe2b5d06a2550e8107b0c3d515358ba72e443663f7e274b60b9d340",
+        "loop": true,
+        "loop_offset_seconds": 0
+      }
+    },
+    {
+      "number": 6,
+      "id": "break-circuit-06-null-sanctum",
+      "title": "Null Sanctum",
+      "bpm": 160,
+      "scene": "機械聖堂・守護者戦",
+      "mp3": {
+        "path": "mp3/06_Null_Sanctum.mp3",
+        "duration_seconds": 123.888,
+        "bytes": 3209631,
+        "sha256": "6341f149de8b93f5e9f64f12e2b34527558a26a42b9460c1bee3ce01c19c004e"
+      },
+      "game": {
+        "path": "godot/audio/sera_break_circuit/06_Null_Sanctum.ogg",
+        "duration_seconds": 90,
+        "bytes": 2036917,
+        "sha256": "dd0e6fad5b1bce7fc9ede519c0d436eda77b88f3b4491184e103a03aed3b8a0b",
+        "loop": true,
+        "loop_offset_seconds": 0
+      }
+    },
+    {
+      "number": 7,
+      "id": "break-circuit-07-skyhook",
+      "title": "Skyhook",
+      "bpm": 178,
+      "scene": "空中追撃戦",
+      "mp3": {
+        "path": "mp3/07_Skyhook.mp3",
+        "duration_seconds": 120.4337,
+        "bytes": 3289618,
+        "sha256": "1e7153353527e0a1ba75143fd0518c0e04af353416d0fc58d228bd76fb2781a1"
+      },
+      "game": {
+        "path": "godot/audio/sera_break_circuit/07_Skyhook.ogg",
+        "duration_seconds": 107.8656,
+        "bytes": 2727489,
+        "sha256": "5e014b0fd39e27dbfbd69546335c4b075b35894ba70fd3612169eef64624dff6",
+        "loop": true,
+        "loop_offset_seconds": 0
+      }
+    },
+    {
+      "number": 8,
+      "id": "break-circuit-08-iron-swarm",
+      "title": "Iron Swarm",
+      "bpm": 182,
+      "scene": "無人機の群れとの乱戦",
+      "mp3": {
+        "path": "mp3/08_Iron_Swarm.mp3",
+        "duration_seconds": 117.513,
+        "bytes": 2988685,
+        "sha256": "c4fe17cd8065bd9922ea0c0326bc76e6cc6b744545cce756f3ad1259f9decaaa"
+      },
+      "game": {
+        "path": "godot/audio/sera_break_circuit/08_Iron_Swarm.ogg",
+        "duration_seconds": 110.769,
+        "bytes": 2552709,
+        "sha256": "d80267b0ea926ab4de5f1ac1c739e8f4d3ef35d87dc2bd6f61df12804badf6b7",
+        "loop": true,
+        "loop_offset_seconds": 0
+      }
+    },
+    {
+      "number": 9,
+      "id": "break-circuit-09-whiteout",
+      "title": "Whiteout",
+      "bpm": 168,
+      "scene": "雪原の決闘",
+      "mp3": {
+        "path": "mp3/09_Whiteout.mp3",
+        "duration_seconds": 129.3933,
+        "bytes": 3409067,
+        "sha256": "f6df04000b5c90d768097beb69570fbfc699fb24a2ce8b9f08fc0fa446b13c92"
+      },
+      "game": {
+        "path": "godot/audio/sera_break_circuit/09_Whiteout.ogg",
+        "duration_seconds": 91.4399,
+        "bytes": 2092947,
+        "sha256": "39682ecf7561fff201a5fc6dcb11ab3d0b5bff56376932425f393e2cdbd4668e",
+        "loop": true,
+        "loop_offset_seconds": 0
+      }
+    },
+    {
+      "number": 10,
+      "id": "break-circuit-10-last-relay",
+      "title": "Last Relay",
+      "bpm": 174,
+      "scene": "セラとクレートの最終決戦",
+      "mp3": {
+        "path": "mp3/10_Last_Relay.mp3",
+        "duration_seconds": 146.7233,
+        "bytes": 3492134,
+        "sha256": "5dd28254b1243266cff284735088466b881709a31b1190c10d5b81b500bb75d6"
+      },
+      "game": {
+        "path": "godot/audio/sera_break_circuit/10_Last_Relay.ogg",
+        "duration_seconds": 137.9381,
+        "bytes": 3071761,
+        "sha256": "ede5d21269bcb697f05c0073dfb9b8f9e9b73764ed786166ad98f7511572031f",
+        "loop": true,
+        "loop_offset_seconds": 0
+      }
+    }
+  ]
+}
