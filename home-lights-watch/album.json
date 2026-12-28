@@ -1,0 +1,113 @@
+{
+  "title": "SERA / HOME LIGHTS — 静かな警戒",
+  "tracks": [
+    {
+      "id": "watch-starter-01",
+      "title": "トタン屋根の夜",
+      "hubId": "starter",
+      "hubName": "初期拠点",
+      "durationSeconds": 102.0,
+      "src": "starter/starter-01.mp3",
+      "sha256": "fcfaf85851eb3c206a27cf9f1f3f766ad6c7826802a8257f274b67f4695673c0",
+      "mix": "watch",
+      "lufs": -21.5,
+      "truePeak": -4.3
+    },
+    {
+      "id": "watch-starter-02",
+      "title": "ふたりぶんの工具",
+      "hubId": "starter",
+      "hubName": "初期拠点",
+      "durationSeconds": 96.0,
+      "src": "starter/starter-02.mp3",
+      "sha256": "2e71ba00f42e82c19b19cd55475a0365cdf2079a8859394ca1249ec09644db6e",
+      "mix": "watch",
+      "lufs": -21.5,
+      "truePeak": -8.0
+    },
+    {
+      "id": "watch-starter-03",
+      "title": "灯りを消さずに",
+      "hubId": "starter",
+      "hubName": "初期拠点",
+      "durationSeconds": 106.0,
+      "src": "starter/starter-03.mp3",
+      "sha256": "bfe2579fca44b86f13e17de4da92a18cf6aa0cdeb4943855364e839eeb22ef9c",
+      "mix": "watch",
+      "lufs": -21.5,
+      "truePeak": -5.3
+    },
+    {
+      "id": "watch-base-01",
+      "title": "クレートの朝仕事",
+      "hubId": "base",
+      "hubName": "BASE",
+      "durationSeconds": 97.3,
+      "src": "base/base-01.mp3",
+      "sha256": "cbe00d73eb47f031db64592e5cb2b1b3d9aa0e29bce942f9b630ab3678204fc5",
+      "mix": "watch",
+      "lufs": -21.5,
+      "truePeak": -9.1
+    },
+    {
+      "id": "watch-base-02",
+      "title": "炉のそばで",
+      "hubId": "base",
+      "hubName": "BASE",
+      "durationSeconds": 104.0,
+      "src": "base/base-02.mp3",
+      "sha256": "e7222ba0f5ac99c97681b87b943ceffe0a15490618deffcb746327efff0fa974",
+      "mix": "watch",
+      "lufs": -21.5,
+      "truePeak": -8.6
+    },
+    {
+      "id": "watch-base-03",
+      "title": "三本の作業腕",
+      "hubId": "base",
+      "hubName": "BASE",
+      "durationSeconds": 96.0,
+      "src": "base/base-03.mp3",
+      "sha256": "26ab5ff56485fe31a1cddd5ce1148e0b2da2e3851ae602bc8a61a78111df2389",
+      "mix": "watch",
+      "lufs": -21.7,
+      "truePeak": -4.3
+    },
+    {
+      "id": "watch-nexus-01",
+      "title": "検査リングの青",
+      "hubId": "nexus",
+      "hubName": "NEXUS",
+      "durationSeconds": 108.0,
+      "src": "nexus/nexus-01.mp3",
+      "sha256": "6593423d25ede827f3af1264e36b92e767acb12691715fd8a879915384a4357c",
+      "mix": "watch",
+      "lufs": -21.5,
+      "truePeak": -8.9
+    },
+    {
+      "id": "watch-nexus-02",
+      "title": "換装シーケンス",
+      "hubId": "nexus",
+      "hubName": "NEXUS",
+      "durationSeconds": 98.0,
+      "src": "nexus/nexus-02.mp3",
+      "sha256": "2998ea733a2e6ec1aad2f0486ddb8d57e518847b46f2ece90448f9c98c3a6f76",
+      "mix": "watch",
+      "lufs": -21.5,
+      "truePeak": -7.5
+    },
+    {
+      "id": "watch-nexus-03",
+      "title": "ゲートが開く前に",
+      "hubId": "nexus",
+      "hubName": "NEXUS",
+      "durationSeconds": 110.0,
+      "src": "nexus/nexus-03.mp3",
+      "sha256": "6b8c3d8668194937ed3722fa79f01deb914ef2ed3d743f00c23d6f78ac76c8cb",
+      "mix": "watch",
+      "lufs": -21.5,
+      "truePeak": -7.7
+    }
+  ]
+}

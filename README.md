@@ -7,4 +7,5 @@
 
 ## SERA 拠点曲
 
-- [HOME LIGHTS（全9曲）](home-lights/README.md) — 初期拠点・BASE・NEXUSに各3曲。[拠点別に試聴](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub)
+- [HOME LIGHTS（全9曲）](home-lights/README.md) — 初期拠点・BASE・NEXUSに各3曲。[拠点別に試聴](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub&mix=original)
+- [HOME LIGHTS・静かな警戒（全9曲）](home-lights-watch/README.md) — [警戒版を試聴](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub)・[通常版と聴き比べ](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub&mix=both)
