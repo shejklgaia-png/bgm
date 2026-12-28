@@ -1,6 +1,6 @@
 # SERA / 風の通る拠点
 
-[9曲を試聴](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub)　・　[前作と交互に聴き比べる](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub&mix=pair)　・　[ゲームの現行曲と比較](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub&mix=compare)　・　[音源とループ位置の一覧](album.json)
+[9曲を試聴](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub&mix=weathered)　・　[前作と交互に聴き比べる](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub&mix=pair)　・　[ゲームの現行曲と比較](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub&mix=weatheredcompare)　・　[音源とループ位置の一覧](album.json)
 
 3拠点各3曲、合計 15:45。かつて大勢が働いていた場所に、今はセラとクレートの作業音だけが響きます。
 
