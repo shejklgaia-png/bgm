@@ -1,6 +1,6 @@
 # SERA / SANCTUARY　拠点曲・再構成版
 
-[9曲を試聴](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub)　・　[現行の2曲と聴き比べる](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub&mix=compare)　・　[音源とループ位置の一覧](album.json)
+[9曲を試聴](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub&mix=sanctuary)　・　[「風の通る拠点」と聴き比べる](https://shejklgaia-png.github.io/Create_Tool/music/?group=hub&mix=pair)　・　[音源とループ位置の一覧](album.json)
 
 初期拠点、BASE、NEXUSに各3曲。合計 15:45。セラとクレートが作業しながら外の気配をうかがう時間を、軽い刻みと明るい和音で描きました。
 
@@ -12,7 +12,7 @@
 
 現行のゲーム音源から短い鍵盤の音、打音、和音の余韻を切り出し、音色素材として使いました。Soundで作った金属鍵盤、エレピ、シンセの単音を加え、9曲の旋律と伴奏を新たに組み立てました。音高と拍の数値は音源の周波数・打音の間隔から推定しています。
 
-## [初期拠点](https://shejklgaia-png.github.io/Create_Tool/music/?hub=starter)
+## [初期拠点](https://shejklgaia-png.github.io/Create_Tool/music/?hub=starter&mix=sanctuary)
 
 | 曲名・MP3 | 時間 | BPM | ゲーム用 | ループ開始 |
 |---|---:|---:|---|---:|
@@ -24,7 +24,7 @@
 - **ふたりぶんの工具**　二人が交互に工具を渡すように、丸い打音と短いエレピの旋律を左右に振りました。裏拍の返事が少しずつ変わります。
 - **灯りを消さずに**　夜明け間近のガレージ。薄く伸びる和音に、ファからドへ上がる小さな合図を重ねました。後半で高い音が追い付きます。
 
-## [BASE](https://shejklgaia-png.github.io/Create_Tool/music/?hub=base&mix=compare)
+## [BASE](https://shejklgaia-png.github.io/Create_Tool/music/?hub=base&mix=sanctuary)
 
 | 曲名・MP3 | 時間 | BPM | ゲーム用 | ループ開始 |
 |---|---:|---:|---|---:|
@@ -36,7 +36,7 @@
 - **炉のそばで**　炉が温まるようにエレピの和音を長く残し、裏拍にだけ金属の音を置きました。中盤では短い高音の応答を挟みます。
 - **三本の作業腕**　3つずつ区切ったフレーズを左右から重ねます。作業腕がふと止まる一拍を挟んで、低音と打音が一緒に動き出します。
 
-## [NEXUS](https://shejklgaia-png.github.io/Create_Tool/music/?hub=nexus&mix=compare)
+## [NEXUS](https://shejklgaia-png.github.io/Create_Tool/music/?hub=nexus&mix=sanctuary)
 
 | 曲名・MP3 | 時間 | BPM | ゲーム用 | ループ開始 |
 |---|---:|---:|---|---:|
